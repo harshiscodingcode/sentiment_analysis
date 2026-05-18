@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "accuracy": 0.3333,
+  "dataset_size": 45,
+  "features_count": 5000,
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "ngram_range": [
+    1,
+    2
+  ]
+}
